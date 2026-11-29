@@ -1,47 +1,59 @@
-# 2076. Process Restricted Friend Requests
+<h2><a href="https://leetcode.com/problems/process-restricted-friend-requests">2198. Process Restricted Friend Requests</a></h2><h3>Hard</h3><hr><p>You are given an integer <code>n</code> indicating the number of people in a network. Each person is labeled from <code>0</code> to <code>n - 1</code>.</p>
 
-**Difficulty:** Medium
+<p>You are also given a <strong>0-indexed</strong> 2D integer array <code>restrictions</code>, where <code>restrictions[i] = [x<sub>i</sub>, y<sub>i</sub>]</code> means that person <code>x<sub>i</sub></code> and person <code>y<sub>i</sub></code> <strong>cannot </strong>become <strong>friends</strong>,<strong> </strong>either <strong>directly</strong> or <strong>indirectly</strong> through other people.</p>
 
-[LeetCode Problem](https://leetcode.com/problems/process-restricted-friend-requests/)
+<p>Initially, no one is friends with each other. You are given a list of friend requests as a <strong>0-indexed</strong> 2D integer array <code>requests</code>, where <code>requests[j] = [u<sub>j</sub>, v<sub>j</sub>]</code> is a friend request between person <code>u<sub>j</sub></code> and person <code>v<sub>j</sub></code>.</p>
 
-## Approach: Disjoint Set Union (Union-Find)
+<p>A friend request is <strong>successful </strong>if <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> can be <strong>friends</strong>. Each friend request is processed in the given order (i.e., <code>requests[j]</code> occurs before <code>requests[j + 1]</code>), and upon a successful request, <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> <strong>become direct friends</strong> for all future friend requests.</p>
 
-Use a Union-Find data structure to maintain connected friend groups.
+<p>Return <em>a <strong>boolean array</strong> </em><code>result</code>,<em> where each </em><code>result[j]</code><em> is </em><code>true</code><em> if the </em><code>j<sup>th</sup></code><em> friend request is <strong>successful</strong> or </em><code>false</code><em> if it is not</em>.</p>
 
-Each person initially belongs to their own set. When a friend request arrives, find the representatives of both people.
+<p><strong>Note:</strong> If <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> are already direct friends, the request is still <strong>successful</strong>.</p>
 
-If they already belong to the same set, the request is accepted.
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-Otherwise, check every restriction:
+<pre>
+<strong>Input:</strong> n = 3, restrictions = [[0,1]], requests = [[0,2],[2,1]]
+<strong>Output:</strong> [true,false]
+<strong>Explanation:
+</strong>Request 0: Person 0 and person 2 can be friends, so they become direct friends. 
+Request 1: Person 2 and person 1 cannot be friends since person 0 and person 1 would be indirect friends (1--2--0).
+</pre>
 
-1. Find the representatives of both people in each restriction.
-2. Check whether accepting the current request would merge the two restricted groups.
-3. If it would violate a restriction, reject the request.
-4. Otherwise, merge the two sets using Union-Find.
+<p><strong class="example">Example 2:</strong></p>
 
-## Union-Find Optimizations
+<pre>
+<strong>Input:</strong> n = 3, restrictions = [[0,1]], requests = [[1,2],[0,2]]
+<strong>Output:</strong> [true,false]
+<strong>Explanation:
+</strong>Request 0: Person 1 and person 2 can be friends, so they become direct friends.
+Request 1: Person 0 and person 2 cannot be friends since person 0 and person 1 would be indirect friends (0--2--1).
+</pre>
 
-- **Path Compression:** Makes future find operations faster.
-- **Union by Size:** Attaches the smaller set to the larger set.
-- **Set Count:** Tracks the number of connected components.
+<p><strong class="example">Example 3:</strong></p>
 
-## Complexity Analysis
+<pre>
+<strong>Input:</strong> n = 5, restrictions = [[0,1],[1,2],[2,3]], requests = [[0,4],[1,2],[3,1],[3,4]]
+<strong>Output:</strong> [true,false,true,false]
+<strong>Explanation:
+</strong>Request 0: Person 0 and person 4 can be friends, so they become direct friends.
+Request 1: Person 1 and person 2 cannot be friends since they are directly restricted.
+Request 2: Person 3 and person 1 can be friends, so they become direct friends.
+Request 3: Person 3 and person 4 cannot be friends since person 0 and person 1 would be indirect friends (0--4--3--1).
+</pre>
 
-Let:
-- `n` = number of people
-- `r` = number of restrictions
-- `q` = number of friend requests
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-- **Time:** `O(n + q × r × α(n))`
-- **Space:** `O(n + q)`
-
-Here, `α(n)` is the inverse Ackermann function, which grows extremely slowly.
-
-## Key Concepts
-
-- Disjoint Set Union (DSU)
-- Union-Find
-- Path Compression
-- Union by Size
-- Graph Connectivity
-- 
+<ul>
+	<li><code>2 &lt;= n &lt;= 1000</code></li>
+	<li><code>0 &lt;= restrictions.length &lt;= 1000</code></li>
+	<li><code>restrictions[i].length == 2</code></li>
+	<li><code>0 &lt;= x<sub>i</sub>, y<sub>i</sub> &lt;= n - 1</code></li>
+	<li><code>x<sub>i</sub> != y<sub>i</sub></code></li>
+	<li><code>1 &lt;= requests.length &lt;= 1000</code></li>
+	<li><code>requests[j].length == 2</code></li>
+	<li><code>0 &lt;= u<sub>j</sub>, v<sub>j</sub> &lt;= n - 1</code></li>
+	<li><code>u<sub>j</sub> != v<sub>j</sub></code></li>
+</ul>
