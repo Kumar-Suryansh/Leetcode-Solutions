@@ -107,4 +107,12 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
