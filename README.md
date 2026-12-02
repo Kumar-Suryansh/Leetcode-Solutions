@@ -22,6 +22,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -50,12 +51,14 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -101,6 +104,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -122,6 +126,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -156,4 +161,12 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
