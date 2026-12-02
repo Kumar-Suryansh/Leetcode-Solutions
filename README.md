@@ -22,6 +22,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -51,6 +52,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Sorting
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -70,6 +72,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Math
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
