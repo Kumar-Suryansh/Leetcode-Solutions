@@ -194,5 +194,10 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
