@@ -61,6 +61,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -187,4 +188,8 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
