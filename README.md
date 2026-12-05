@@ -64,11 +64,13 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -131,6 +133,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union-Find
 |  |
 | ------- |
