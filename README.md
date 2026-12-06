@@ -26,6 +26,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -156,6 +157,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Combinatorics
 |  |
