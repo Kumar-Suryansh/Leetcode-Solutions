@@ -50,6 +50,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -66,6 +67,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -150,6 +152,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
