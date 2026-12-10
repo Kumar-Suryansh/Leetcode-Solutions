@@ -28,6 +28,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -103,6 +104,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Sliding Window
 |  |
 | ------- |
