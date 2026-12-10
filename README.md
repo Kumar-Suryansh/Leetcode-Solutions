@@ -29,6 +29,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -69,6 +70,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [0020-valid-parentheses](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -121,6 +123,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3934-smallest-unique-subarray](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -233,4 +236,8 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
