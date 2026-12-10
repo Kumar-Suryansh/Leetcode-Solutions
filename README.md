@@ -28,6 +28,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -119,6 +120,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3934-smallest-unique-subarray](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -136,6 +138,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union-Find
