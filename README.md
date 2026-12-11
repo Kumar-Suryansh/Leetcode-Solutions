@@ -74,6 +74,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -218,6 +219,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
