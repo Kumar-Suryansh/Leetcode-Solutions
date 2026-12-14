@@ -27,6 +27,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -55,6 +56,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -249,4 +251,8 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
