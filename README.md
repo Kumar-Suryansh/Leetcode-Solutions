@@ -37,6 +37,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -61,6 +62,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -116,6 +118,7 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -263,4 +266,8 @@ Solutions are automatically pushed using [LeetHub v2](https://github.com/arunbha
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kumar-Suryansh/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
